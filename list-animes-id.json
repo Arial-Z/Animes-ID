@@ -60622,5 +60622,45 @@
     "anidb_id": "20348",
     "mal_id": "62534",
     "anilist_id": "199068"
+  },
+  {
+    "tvdb_id": "461714",
+    "tvdb_season": "2",
+    "tvdb_epoffset": "0",
+    "anidb_id": "20417",
+    "mal_id": "65071",
+    "anilist_id": "217329"
+  },
+  {
+    "tvdb_id": "483938",
+    "tvdb_season": "1",
+    "tvdb_epoffset": "0",
+    "anidb_id": "20480",
+    "mal_id": "65205",
+    "anilist_id": "218439"
+  },
+  {
+    "tvdb_id": "484002",
+    "tvdb_season": "1",
+    "tvdb_epoffset": "0",
+    "anidb_id": "20495",
+    "mal_id": "",
+    "anilist_id": "218530"
+  },
+  {
+    "tvdb_id": "484794",
+    "tvdb_season": "1",
+    "tvdb_epoffset": "0",
+    "anidb_id": "20515",
+    "mal_id": "",
+    "anilist_id": ""
+  },
+  {
+    "tvdb_id": "485696",
+    "tvdb_season": "1",
+    "tvdb_epoffset": "0",
+    "anidb_id": "20568",
+    "mal_id": "",
+    "anilist_id": ""
   }
 ]
