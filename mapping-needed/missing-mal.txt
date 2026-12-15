@@ -42,6 +42,7 @@ Missing MAL id for Anidb : 9200 fix needed
 Missing MAL id for Anidb : 10060 fix needed
 Missing MAL id for Anidb : 10238 fix needed
 Missing MAL id for Anidb : 11917 fix needed
+Missing MAL id for Anidb : 12244 fix needed
 Missing MAL id for Anidb : 12441 fix needed
 Missing MAL id for Anidb : 13639 fix needed
 Missing MAL id for Anidb : 13793 fix needed
