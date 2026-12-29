@@ -55448,6 +55448,14 @@
     "anilist_id": "169559"
   },
   {
+    "tvdb_id": "398193",
+    "tvdb_season": "2",
+    "tvdb_epoffset": "0",
+    "anidb_id": "18207",
+    "mal_id": "56732",
+    "anilist_id": "169579"
+  },
+  {
     "tvdb_id": "440056",
     "tvdb_season": "1",
     "tvdb_epoffset": "0",
@@ -57480,6 +57488,14 @@
     "anilist_id": "181886"
   },
   {
+    "tvdb_id": "417147",
+    "tvdb_season": "2",
+    "tvdb_epoffset": "0",
+    "anidb_id": "18876",
+    "mal_id": "59928",
+    "anilist_id": "181951"
+  },
+  {
     "tvdb_id": "454822",
     "tvdb_season": "1",
     "tvdb_epoffset": "0",
@@ -58462,6 +58478,14 @@
     "anidb_id": "19237",
     "mal_id": "61301",
     "anilist_id": "188889"
+  },
+  {
+    "tvdb_id": "449988",
+    "tvdb_season": "2",
+    "tvdb_epoffset": "0",
+    "anidb_id": "19238",
+    "mal_id": "61304",
+    "anilist_id": "188892"
   },
   {
     "tvdb_id": "305089",
@@ -59824,6 +59848,14 @@
     "anilist_id": "204357"
   },
   {
+    "tvdb_id": "423732",
+    "tvdb_season": "2",
+    "tvdb_epoffset": "0",
+    "anidb_id": "19775",
+    "mal_id": "63139",
+    "anilist_id": "204363"
+  },
+  {
     "tvdb_id": "453694",
     "tvdb_season": "2",
     "tvdb_epoffset": "0",
@@ -59862,6 +59894,14 @@
     "anidb_id": "19798",
     "mal_id": "63188",
     "anilist_id": "204738"
+  },
+  {
+    "tvdb_id": "293088",
+    "tvdb_season": "3",
+    "tvdb_epoffset": "12",
+    "anidb_id": "19799",
+    "mal_id": "63193",
+    "anilist_id": "204747"
   },
   {
     "tvdb_id": "469053",
@@ -60272,6 +60312,14 @@
     "anilist_id": "209562"
   },
   {
+    "tvdb_id": "475721",
+    "tvdb_season": "1",
+    "tvdb_epoffset": "0",
+    "anidb_id": "19958",
+    "mal_id": "63763",
+    "anilist_id": "209661"
+  },
+  {
     "tvdb_id": "450072",
     "tvdb_season": "2",
     "tvdb_epoffset": "0",
@@ -60326,6 +60374,14 @@
     "anidb_id": "19978",
     "mal_id": "63817",
     "anilist_id": "209983"
+  },
+  {
+    "tvdb_id": "423653",
+    "tvdb_season": "2",
+    "tvdb_epoffset": "0",
+    "anidb_id": "19980",
+    "mal_id": "63822",
+    "anilist_id": "209980"
   },
   {
     "tvdb_id": "473974",
@@ -60528,6 +60584,14 @@
     "anilist_id": "213457"
   },
   {
+    "tvdb_id": "479650",
+    "tvdb_season": "1",
+    "tvdb_epoffset": "0",
+    "anidb_id": "20126",
+    "mal_id": "64467",
+    "anilist_id": "213497"
+  },
+  {
     "tvdb_id": "479657",
     "tvdb_season": "1",
     "tvdb_epoffset": "0",
@@ -60568,6 +60632,14 @@
     "anilist_id": "213702"
   },
   {
+    "tvdb_id": "468734",
+    "tvdb_season": "2",
+    "tvdb_epoffset": "0",
+    "anidb_id": "20150",
+    "mal_id": "64524",
+    "anilist_id": "213752"
+  },
+  {
     "tvdb_id": "462774",
     "tvdb_season": "1",
     "tvdb_epoffset": "0",
@@ -60590,6 +60662,14 @@
     "anidb_id": "20168",
     "mal_id": "64534",
     "anilist_id": "213805"
+  },
+  {
+    "tvdb_id": "479947",
+    "tvdb_season": "1",
+    "tvdb_epoffset": "0",
+    "anidb_id": "20170",
+    "mal_id": "64555",
+    "anilist_id": "213877"
   },
   {
     "tvdb_id": "476227",
@@ -60616,12 +60696,36 @@
     "anilist_id": "198727"
   },
   {
+    "tvdb_id": "305074",
+    "tvdb_season": "0",
+    "tvdb_epoffset": "23",
+    "anidb_id": "20241",
+    "mal_id": "64107",
+    "anilist_id": "211711"
+  },
+  {
+    "tvdb_id": "482319",
+    "tvdb_season": "1",
+    "tvdb_epoffset": "0",
+    "anidb_id": "20345",
+    "mal_id": "64950",
+    "anilist_id": "216624"
+  },
+  {
     "tvdb_id": "254899",
     "tvdb_season": "5",
     "tvdb_epoffset": "0",
     "anidb_id": "20348",
     "mal_id": "62534",
     "anilist_id": "199068"
+  },
+  {
+    "tvdb_id": "72454",
+    "tvdb_season": "0",
+    "tvdb_epoffset": "84",
+    "anidb_id": "20414",
+    "mal_id": "64913",
+    "anilist_id": "217126"
   },
   {
     "tvdb_id": "461714",
