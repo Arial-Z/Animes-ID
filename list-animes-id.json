@@ -60760,10 +60760,26 @@
     "anilist_id": ""
   },
   {
+    "tvdb_id": "484832",
+    "tvdb_season": "1",
+    "tvdb_epoffset": "0",
+    "anidb_id": "20521",
+    "mal_id": "65323",
+    "anilist_id": "219548"
+  },
+  {
     "tvdb_id": "485696",
     "tvdb_season": "1",
     "tvdb_epoffset": "0",
     "anidb_id": "20568",
+    "mal_id": "",
+    "anilist_id": ""
+  },
+  {
+    "tvdb_id": "486528",
+    "tvdb_season": "1",
+    "tvdb_epoffset": "0",
+    "anidb_id": "20618",
     "mal_id": "",
     "anilist_id": ""
   }
