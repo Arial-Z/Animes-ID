@@ -52,3 +52,4 @@ Anidb : 19901 missing from manami-project fix needed
 Anidb : 20009 missing from manami-project fix needed
 Anidb : 20568 missing from manami-project fix needed
 Anidb : 20618 missing from manami-project fix needed
+Anidb : 20647 missing from manami-project fix needed
